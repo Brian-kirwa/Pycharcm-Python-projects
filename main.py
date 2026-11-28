@@ -13,7 +13,7 @@ answers=("A","B","D","D","B")
 question_no=0
 score=0
 guesses=[]
-
+#loop through the questions and options
 for question in questions:
     print("--------******-------")
     print(question)
