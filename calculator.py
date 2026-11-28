@@ -12,6 +12,7 @@ def button_press(num):
 def equals():
 
     global equation_text
+#catch any errors that may occur during the evaluation of the equation
 
     try:
 
