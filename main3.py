@@ -13,7 +13,7 @@ question=[
     Quiz(question_prompts[1],"A"),
     Quiz(question_prompts[2],"B")
 ]
-
+#to run the test
 def run_tests(quiz):
     score = 0
     for i in quiz:
