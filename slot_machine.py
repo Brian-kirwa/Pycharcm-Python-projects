@@ -1,6 +1,6 @@
 #python slot machine
 import random
-
+#spin the slot machine and return a row of symbols
 def spin_row():
 
     symbols=["🍒","🍉","🍋","🛎️","✴️"]
